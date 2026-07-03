@@ -154,7 +154,7 @@
       height: 300px;
       
       vertical-align: top;
-      background-image: url(/img2.jpg);
+      background-image: url(img2.jpg);
       background-size: 100% 100%;
     }
     .card2{
@@ -162,14 +162,14 @@
       height: 300px;
     
       vertical-align: top;
-      background-image: url(/img3.jpg);
+      background-image: url(img3.jpg);
       background-size: 100% 100%;
     }
     .card3{
       width: 23%;
       height: 300px;
       vertical-align: top;
-      background-image: url(/img4.jpg);
+      background-image: url(img4.jpg);
       background-size: 100% 100%;
     }
     .card4{
@@ -177,7 +177,7 @@
       height: 300px;
     
       vertical-align: top;
-      background-image: url(/img5.jpg);
+      background-image: url(img5.jpg);
       background-size: 100% 100%;
     }
     .box-section{
@@ -193,7 +193,7 @@
       height: 300px;
    
       vertical-align: top;
-      background-image: url(/img3.jpg);
+      background-image: url(img3.jpg);
       background-size: 100% 100%;
     }
     .cardb{
@@ -201,7 +201,7 @@
       height: 300px;
      
       vertical-align: top;
-      background-image: url(/img2.jpg);
+      background-image: url(img2.jpg);
       background-size: 100% 100%;
     }
     .cardc{
@@ -210,7 +210,7 @@
     
       display: flex;
       vertical-align: top;
-      background-image: url(/img5.jpg);
+      background-image: url(img5.jpg);
       background-size: 100% 100%;
     }
     .cardd{
@@ -219,7 +219,7 @@
     
       display: flex;
       vertical-align: top;
-      background-image: url(/img4.jpg);
+      background-image: url(img4.jpg);
       background-size: 100% 100%;
     }
     .image-text-type{
@@ -282,7 +282,7 @@
 
 @media (max-width: 600px) {
     .about-main-container {
-        height: auto;      /
+        height: auto;      
         
     }
 
